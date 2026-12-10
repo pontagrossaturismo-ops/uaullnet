@@ -400,9 +400,13 @@
   font-weight: 800;
 }
 
+.lower-footer,
+.developer-credit {
+  background: #000000;
+}
+
 .lower-footer {
   padding: clamp(2.45rem, 5vw, 3.8rem) 0 1.25rem;
-  background: #0b0b0b;
   color: #fff;
 }
 
@@ -468,20 +472,8 @@
   font-weight: 800;
 }
 
-.lower-footer-bottom {
-  margin-top: 1.85rem;
-  padding-top: .9rem;
-  border-top: 1px solid #ffffff45;
-  color: #fff2ea;
-}
-
-.lower-footer-bottom small {
-  font-size: .71rem;
-}
-
 .developer-credit {
   padding-block: 1.4rem;
-  background: #000;
   color: #c7c7c7;
   font-size: .76rem;
   line-height: 1.65;

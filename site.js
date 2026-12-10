@@ -1,6 +1,7 @@
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#menu");
 const mobileLayout = window.matchMedia("(max-width: 780px)");
+let sectionScrollFrame = null;
 
 function setMenu(open) {
   menuButton.setAttribute("aria-expanded", String(open));
@@ -16,9 +17,54 @@ menuButton.addEventListener("click", () => {
   setMenu(menuButton.getAttribute("aria-expanded") !== "true");
 });
 
+function cancelSectionScroll() {
+  if (sectionScrollFrame === null) return;
+
+  cancelAnimationFrame(sectionScrollFrame);
+  sectionScrollFrame = null;
+  document.documentElement.classList.remove("is-scrolling-to-section");
+}
+
+function sectionScrollPosition(section) {
+  const scroller = document.scrollingElement;
+  const padding = parseFloat(getComputedStyle(scroller).scrollPaddingTop) || 0;
+  const target = window.scrollY + section.getBoundingClientRect().top - padding;
+  return Math.max(0, Math.min(target, scroller.scrollHeight - scroller.clientHeight));
+}
+
+function scrollToSection(section) {
+  cancelSectionScroll();
+  const start = window.scrollY;
+  const distance = sectionScrollPosition(section) - start;
+  if (Math.abs(distance) < 1) return;
+
+  const duration = Math.min(820, Math.max(340, Math.abs(distance) * .24));
+  const startedAt = performance.now();
+  document.documentElement.classList.add("is-scrolling-to-section");
+
+  function animateScroll(now) {
+    const progress = Math.min(Math.max((now - startedAt) / duration, 0), 1);
+    if (progress === 1) {
+      window.scrollTo(0, sectionScrollPosition(section));
+      cancelSectionScroll();
+      return;
+    }
+
+    const eased = progress * progress * (3 - 2 * progress);
+    window.scrollTo(0, start + distance * eased);
+    sectionScrollFrame = requestAnimationFrame(animateScroll);
+  }
+
+  sectionScrollFrame = requestAnimationFrame(animateScroll);
+}
+
+window.addEventListener("wheel", cancelSectionScroll, { passive: true });
+window.addEventListener("touchstart", cancelSectionScroll, { passive: true });
+window.addEventListener("popstate", cancelSectionScroll);
+
 document.addEventListener("click", (event) => {
   const link = event.target.closest("a");
-  if (!link || event.defaultPrevented || event.button !== 0 ||
+  if (!link || event.defaultPrevented || event.button > 0 ||
       event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
 
   if (mobileLayout.matches && navigation.contains(link)) setMenu(false);
@@ -31,10 +77,16 @@ document.addEventListener("click", (event) => {
   if (!section) return;
 
   event.preventDefault();
-  if (window.location.hash !== fragment) window.history.pushState(null, "", fragment);
+  if (window.location.hash !== fragment) {
+    try {
+      window.history.pushState(null, "", fragment);
+    } catch (error) {
+      if (error.name !== "SecurityError") throw error;
+    }
+  }
   if (!section.hasAttribute("tabindex")) section.setAttribute("tabindex", "-1");
   section.focus({ preventScroll: true });
-  section.scrollIntoView({ behavior: "smooth", block: "start" });
+  scrollToSection(section);
 });
 
 document.addEventListener("keydown", (event) => {
