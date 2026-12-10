@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uaullnet.com.br/sitemap.xml

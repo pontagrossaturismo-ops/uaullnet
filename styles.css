@@ -229,7 +229,7 @@ details[open] .plus::before { content: "\f63b"; }
   text-transform: uppercase;
 }
 .hero-eyebrow { color: #ffd2b7; }
-.hero-copy h1, .hero-copy h2 {
+.hero-title {
   margin-top: 11px;
   max-width: 15ch;
   font-size: clamp(2.65rem, 5.1vw, 4.85rem);
@@ -298,7 +298,7 @@ details[open] .plus::before { content: "\f63b"; }
   border-radius: 17px 17px 0 0;
   background: white;
 }
-.plans-intro h2, .section h2 {
+.plans-intro h1, .section h2 {
   margin-top: 5px;
   font-size: clamp(1.85rem, 3.4vw, 3.05rem);
   font-weight: 800;
@@ -355,8 +355,8 @@ details[open] .plus::before { content: "\f63b"; }
 .plan-card-rural .plan-top { background: linear-gradient(125deg, #62503e, #423327); }
 .plan-label { margin-bottom: 5px; color: #f3f2f0; font-size: .69rem; font-weight: 800; letter-spacing: .075em; text-transform: uppercase; }
 .plan-label span { margin-inline: 2px; }
-.plan-top h3 { font-size: clamp(1.7rem, 3vw, 2.5rem); line-height: 1.04; font-weight: 800; letter-spacing: -.055em; }
-.plan-top h3 span { font-size: .62em; letter-spacing: -.02em; }
+.plan-top h2 { font-size: clamp(1.7rem, 3vw, 2.5rem); line-height: 1.04; font-weight: 800; letter-spacing: -.055em; }
+.plan-top h2 span { font-size: .62em; letter-spacing: -.02em; }
 .plan-icon { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border: 1px solid #ffffff5c; border-radius: 10px; background: #ffffff14; font-size: 17px; }
 .plan-body { flex: 1; padding: 16px 20px 18px; }
 .plan-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px; }
@@ -472,7 +472,7 @@ details[open] .plus::before { content: "\f63b"; }
   .utility-inner { min-height: 32px; gap: 9px; }
   .utility-inner a { font-size: .64rem; gap: 4px; }
   .hero-inner { min-height: 457px; padding-block: 115px 93px; }
-  .hero-copy h1, .hero-copy h2 { font-size: clamp(2.25rem, 9.2vw, 2.9rem); }
+  .hero-title { font-size: clamp(2.25rem, 9.2vw, 2.9rem); }
   .hero-description { margin-top: 10px; }
   .hero-arrow { top: 26%; }
   .hero-actions { margin-top: 16px; }
@@ -486,7 +486,7 @@ details[open] .plus::before { content: "\f63b"; }
 
 @media (max-width: 359px) {
   .hero-inner { min-height: 490px; padding-top: 80px; }
-  .hero-copy h1, .hero-copy h2 { font-size: 2rem; }
+  .hero-title { font-size: 2rem; }
   .hero-arrow { top: 72px; }
 }
 
