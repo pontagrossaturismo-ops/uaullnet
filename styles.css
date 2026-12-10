@@ -183,6 +183,18 @@ details[open] .plus::before { content: "\f63b"; }
 .hero { position: relative; overflow: hidden; background: #111c2b; color: white; }
 .hero :focus-visible { outline-color: #ffd4b9; }
 .hero [data-hero-slide] { position: relative; isolation: isolate; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero.has-slide-transition [data-hero-slide]:not([hidden]) {
+    animation: hero-slide-reveal .36s ease-out;
+  }
+
+  @keyframes hero-slide-reveal {
+    from { opacity: .66; }
+    to { opacity: 1; }
+  }
+}
+
 .hero [data-hero-slide]::after {
   content: "";
   position: absolute;
@@ -428,6 +440,12 @@ details[open] .plus::before { content: "\f63b"; }
   .plan-filters button { flex: auto; padding-inline: 6px; font-size: .72rem; }
   .plan-grid { grid-template-columns: 1fr; gap: 11px; margin-top: 12px; }
   .plan-top { min-height: 86px; }
+}
+
+@media (max-width: 359px) {
+  .hero-inner { min-height: 490px; padding-top: 80px; }
+  .hero-copy h1, .hero-copy h2 { font-size: 2rem; }
+  .hero-arrow { top: 72px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
