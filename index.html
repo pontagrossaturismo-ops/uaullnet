@@ -6,15 +6,15 @@
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Conheça os planos residenciais, comerciais e rurais da Uaullnet no Paraná. Consulte a cobertura e fale com a equipe pelo WhatsApp.">
   <title>Uaullnet | Internet fibra e TV no Paraná</title>
-  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="icon" href="assets/favico.png" type="image/png">
   <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="lower.css">
   <script src="site.js" defer></script>
 </head>
-<body>
+<body id="inicio">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header" id="inicio">
+  <header class="site-header">
     <div class="utility-bar">
       <div class="wrap utility-inner">
         <a href="#contato"><i class="icon pin" aria-hidden="true"></i> Centro do Paraná</a>
@@ -22,8 +22,9 @@
       </div>
     </div>
     <div class="wrap header-inner">
-      <a class="brand" href="#inicio" aria-label="Uaullnet, início">
-        <img src="assets/logo-uaull.png" alt="Uaullnet" width="1500" height="583">
+      <a class="brand header-brand" href="#inicio" aria-label="Uaullnet, início">
+        <img class="header-logo header-logo-official" src="assets/logo-oficial.webp" alt="" width="440" height="171">
+        <img class="header-logo header-logo-white" src="assets/logo-branco.webp" alt="" width="440" height="171">
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>
         <i class="icon menu-icon" aria-hidden="true"></i><span class="sr-only">Menu principal</span>
@@ -73,12 +74,34 @@
           </div>
         </div>
       </div>
+      <div data-hero-slide hidden>
+        <div class="hero-media hero-media-rural">
+          <img src="assets/rural.webp" alt="" width="1920" height="1080" loading="lazy">
+        </div>
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow hero-eyebrow"><i class="icon broadcast" aria-hidden="true"></i> Internet rural</p>
+            <h2>Internet para sua propriedade rural.</h2>
+            <p class="hero-description">Conecte-se por fibra óptica ou rádio, conforme a cobertura no seu endereço.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20internet%20rural%20da%20Uaullnet." target="_blank" rel="noopener">Consultar disponibilidade <i class="icon arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
       <div class="hero-controls" data-hero-controls hidden>
         <button class="hero-arrow hero-prev" type="button" data-hero-prev aria-label="Destaque anterior"><i class="icon chevron-left" aria-hidden="true"></i></button>
         <button class="hero-arrow hero-next" type="button" data-hero-next aria-label="Próximo destaque"><i class="icon chevron-right" aria-hidden="true"></i></button>
-        <div class="hero-dots" role="group" aria-label="Selecionar destaque">
-          <button type="button" data-hero-dot="0" aria-label="Internet fibra óptica" aria-pressed="true"></button>
-          <button type="button" data-hero-dot="1" aria-label="Internet e TV" aria-pressed="false"></button>
+        <div class="hero-indicators">
+          <button class="hero-playback" type="button" data-hero-playback>
+            <i class="icon pause" aria-hidden="true"></i>
+            <span class="sr-only" data-hero-playback-label>Pausar carrossel</span>
+          </button>
+          <div class="hero-dots" role="group" aria-label="Selecionar destaque">
+            <button type="button" data-hero-dot="0" aria-label="Internet fibra óptica" aria-pressed="true"></button>
+            <button type="button" data-hero-dot="1" aria-label="Internet e TV" aria-pressed="false"></button>
+            <button type="button" data-hero-dot="2" aria-label="Internet rural" aria-pressed="false"></button>
+          </div>
         </div>
       </div>
       <p class="sr-only" data-hero-status role="status"></p>
@@ -119,7 +142,7 @@
               Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
             </a>
           </article>
-          <article class="plan-card plan-card-tv" data-plan-category="residencial">
+          <article class="plan-card" data-plan-category="residencial">
             <div class="plan-top">
               <div>
                 <p class="plan-label">Residencial <span>·</span> 100% fibra óptica</p>
@@ -139,7 +162,7 @@
               Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
             </a>
           </article>
-          <article class="plan-card plan-card-tv" data-plan-category="residencial">
+          <article class="plan-card" data-plan-category="residencial">
             <div class="plan-top">
               <div>
                 <p class="plan-label">Residencial <span>·</span> 100% fibra óptica</p>
@@ -159,7 +182,7 @@
               Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
             </a>
           </article>
-          <article class="plan-card plan-card-tv" data-plan-category="residencial">
+          <article class="plan-card" data-plan-category="residencial">
             <div class="plan-top">
               <div>
                 <p class="plan-label">Residencial <span>·</span> 100% fibra óptica</p>
@@ -399,7 +422,7 @@
     <div class="wrap lower-footer-grid">
       <div class="lower-footer-brand">
         <a class="brand" href="#inicio" aria-label="Uaullnet, início">
-          <img src="assets/logo-uaull.png" alt="Uaullnet" width="1500" height="583" loading="lazy" decoding="async">
+          <img src="assets/logo-branco.webp" alt="Uaullnet" width="440" height="171" loading="lazy" decoding="async">
         </a>
         <p>Internet para casas, empresas e propriedades rurais no centro do Paraná.</p>
       </div>

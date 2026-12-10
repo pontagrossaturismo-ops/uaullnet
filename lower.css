@@ -266,6 +266,11 @@
   font-size: 1.17rem;
 }
 
+.benefits-list .icon {
+  background: var(--orange);
+  color: #fff;
+}
+
 .benefits-list strong,
 .benefits-list span {
   display: block;
@@ -397,7 +402,7 @@
 
 .lower-footer {
   padding: clamp(2.45rem, 5vw, 3.8rem) 0 1.25rem;
-  background: #943109;
+  background: #0b0b0b;
   color: #fff;
 }
 
@@ -409,9 +414,6 @@
 
 .lower-footer .brand {
   width: min(144px, 100%);
-  padding: .2rem .38rem;
-  border-radius: 7px;
-  background: #fff;
 }
 
 .lower-footer .brand img {
