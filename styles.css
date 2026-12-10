@@ -413,6 +413,7 @@ details[open] .plus::before { content: "\f63b"; }
   border-radius: inherit;
   box-shadow: 0 0 0 7px #39ca63;
   opacity: .28;
+  animation: whatsapp-pulse 1.9s ease-in-out infinite;
   pointer-events: none;
   content: "";
 }
@@ -424,13 +425,9 @@ details[open] .plus::before { content: "\f63b"; }
   box-shadow: 0 0 0 6px #106134;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .whatsapp-float::before { animation: whatsapp-pulse 1.9s ease-in-out infinite; }
-
-  @keyframes whatsapp-pulse {
-    0%, 100% { opacity: 0; }
-    50% { opacity: .5; }
-  }
+@keyframes whatsapp-pulse {
+  0%, 100% { opacity: 0; }
+  50% { opacity: .5; }
 }
 
 @media (max-width: 1060px) {
@@ -496,4 +493,5 @@ details[open] .plus::before { content: "\f63b"; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
+  .whatsapp-float::before { animation-duration: 2.8s; }
 }
