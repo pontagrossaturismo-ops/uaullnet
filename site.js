@@ -68,3 +68,32 @@ if (heroControls) {
   }
   heroControls.hidden = false;
 }
+
+const planFilters = document.querySelector("[data-plan-filters]");
+const planStatus = document.querySelector("[data-plan-status]");
+
+if (planFilters && planStatus) {
+  const buttons = planFilters.querySelectorAll("button[data-plan-filter]");
+  const cards = document.querySelectorAll("[data-plan-category]");
+
+  function selectPlanFilter(category) {
+    let visibleCount = 0;
+
+    for (const card of cards) {
+      const visible = category === "all" || card.dataset.planCategory === category;
+      card.hidden = !visible;
+      visibleCount += Number(visible);
+    }
+    for (const button of buttons) {
+      button.setAttribute("aria-pressed", String(button.dataset.planFilter === category));
+    }
+
+    planStatus.textContent = visibleCount === 1 ? "1 plano exibido" : `${visibleCount} planos exibidos`;
+  }
+
+  for (const button of buttons) {
+    button.addEventListener("click", () => selectPlanFilter(button.dataset.planFilter));
+  }
+  selectPlanFilter("all");
+  planFilters.hidden = false;
+}

@@ -15,17 +15,23 @@
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header" id="inicio">
+    <div class="utility-bar">
+      <div class="wrap utility-inner">
+        <a href="#contato"><i class="icon pin" aria-hidden="true"></i> Centro do Paraná</a>
+        <a href="#suporte"><i class="icon headset" aria-hidden="true"></i> Atendimento de domingo a domingo</a>
+      </div>
+    </div>
     <div class="wrap header-inner">
       <a class="brand" href="#inicio" aria-label="Uaullnet, início">
-        <span class="brand-mark"><i class="icon wifi" aria-hidden="true"></i></span>
-        <span>uaullnet<span class="brand-period">.</span></span>
+        <img src="assets/logo-uaull.png" alt="Uaullnet" width="1500" height="583">
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>
         <i class="icon menu-icon" aria-hidden="true"></i><span class="sr-only">Menu principal</span>
       </button>
       <nav class="navigation" id="menu" aria-label="Principal">
-        <a href="#inicio">Início</a>
         <a href="#planos">Planos</a>
+        <a href="#tv">Internet + TV</a>
+        <a href="#beneficios">Benefícios</a>
         <a href="#suporte">Suporte</a>
         <a class="button button-primary header-contact" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ola,%20quero%20contratar%20um%20Plano!" target="_blank" rel="noopener">
           <i class="icon whatsapp" aria-hidden="true"></i> Fale conosco
@@ -37,26 +43,33 @@
   <main id="conteudo" tabindex="-1">
     <section class="hero" aria-label="Destaques Uaullnet" aria-roledescription="carrossel">
       <div data-hero-slide>
-        <div class="hero-media">
-          <img src="assets/banner-tv.webp" alt="" width="1600" height="640" fetchpriority="high">
+        <div class="hero-media hero-media-gaming">
+          <img src="assets/banner-gaming.webp" alt="" width="1920" height="1080" fetchpriority="high">
         </div>
         <div class="wrap hero-inner">
           <div class="hero-copy">
-            <h1>Internet + velocidade<br>+ TV<span>.</span></h1>
-            <p>Escolha seu plano de fibra óptica e aproveite as opções com mais de 150 canais de TV.</p>
-            <a class="button button-primary" href="#planos">Ver nossos planos <i class="icon arrow-down" aria-hidden="true"></i></a>
+            <p class="eyebrow hero-eyebrow"><i class="icon wifi" aria-hidden="true"></i> Internet fibra óptica</p>
+            <h1>Internet para jogar, assistir e trabalhar.</h1>
+            <p class="hero-description">Escolha o plano Uaullnet que combina com sua casa, seu negócio ou sua propriedade rural.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#planos">Conhecer os planos <i class="icon arrow-down" aria-hidden="true"></i></a>
+              <a class="button button-ghost" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20da%20Uaullnet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener">Consultar cobertura</a>
+            </div>
           </div>
         </div>
       </div>
       <div data-hero-slide hidden>
-        <div class="hero-media hero-media-residential">
-          <img src="assets/casa-conectada.webp" alt="" width="1200" height="900" loading="lazy">
+        <div class="hero-media hero-media-tv">
+          <img src="assets/banner-tv.webp" alt="" width="1600" height="640" loading="lazy">
         </div>
         <div class="wrap hero-inner">
           <div class="hero-copy">
-            <h2>Fibra óptica<br>para sua casa<span>.</span></h2>
-            <p>Escolha a velocidade para trabalhar, estudar, jogar e assistir de casa.</p>
-            <a class="button button-primary" href="#residencial">Ver planos residenciais <i class="icon arrow-down" aria-hidden="true"></i></a>
+            <p class="eyebrow hero-eyebrow"><i class="icon tv" aria-hidden="true"></i> Internet + TV</p>
+            <h2>Mais de 150 canais de TV.</h2>
+            <p class="hero-description">Entretenimento para toda a família nos planos residenciais de 550, 700 e 850 Mega.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#tv">Ver Internet + TV <i class="icon arrow-down" aria-hidden="true"></i></a>
+            </div>
           </div>
         </div>
       </div>
@@ -64,247 +77,355 @@
         <button class="hero-arrow hero-prev" type="button" data-hero-prev aria-label="Destaque anterior"><i class="icon chevron-left" aria-hidden="true"></i></button>
         <button class="hero-arrow hero-next" type="button" data-hero-next aria-label="Próximo destaque"><i class="icon chevron-right" aria-hidden="true"></i></button>
         <div class="hero-dots" role="group" aria-label="Selecionar destaque">
-          <button type="button" data-hero-dot="0" aria-label="Internet, velocidade e TV" aria-pressed="true"></button>
-          <button type="button" data-hero-dot="1" aria-label="Fibra óptica para sua casa" aria-pressed="false"></button>
+          <button type="button" data-hero-dot="0" aria-label="Internet fibra óptica" aria-pressed="true"></button>
+          <button type="button" data-hero-dot="1" aria-label="Internet e TV" aria-pressed="false"></button>
         </div>
       </div>
       <p class="sr-only" data-hero-status role="status"></p>
     </section>
 
-    <section class="plans section" id="planos" aria-label="Planos Uaullnet">
+    <section class="plans" id="planos" aria-labelledby="planos-title">
       <div class="wrap">
-        <section class="plan-panel" id="residencial" aria-labelledby="residencial-title">
-          <h2 class="plan-category-title" id="residencial-title">Planos <em>Residenciais 100% Fibra Óptica</em></h2>
-          <div class="plan-grid">
-            <article class="plan-card">
-              <h3>250<span>Mega</span></h3>
-              <p class="plan-label">100% fibra óptica</p>
-              <ul class="plan-features">
-                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
-              </ul>
-              <p class="plan-price"><span>R$</span> <strong>89<sup>,90</sup></strong> <small>/ mês</small></p>
-              <a class="button button-outline plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Residencial%20de%20250%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener"
-                aria-label="Contratar plano residencial de 250 Mega pelo WhatsApp">Quero contratar</a>
-            </article>
-            <article class="plan-card">
-              <h3>550<span>Mega</span></h3>
-              <p class="plan-label">100% fibra óptica</p>
-              <ul class="plan-features">
-                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> TV com mais de 150 canais</li>
-              </ul>
-              <p class="plan-price"><span>R$</span> <strong>99<sup>,90</sup></strong> <small>/ mês</small></p>
-              <a class="button button-outline plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Residencial%20de%20550%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener"
-                aria-label="Contratar plano residencial de 550 Mega pelo WhatsApp">Quero contratar</a>
-            </article>
-            <article class="plan-card">
-              <h3>700<span>Mega</span></h3>
-              <p class="plan-label">100% fibra óptica</p>
-              <ul class="plan-features">
-                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> TV com mais de 150 canais</li>
-              </ul>
-              <p class="plan-price"><span>R$</span> <strong>119<sup>,90</sup></strong> <small>/ mês</small></p>
-              <a class="button button-outline plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Residencial%20de%20700%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener"
-                aria-label="Contratar plano residencial de 700 Mega pelo WhatsApp">Quero contratar</a>
-            </article>
-            <article class="plan-card">
-              <h3>850<span>Mega</span></h3>
-              <p class="plan-label">100% fibra óptica</p>
-              <ul class="plan-features">
-                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> TV com mais de 150 canais</li>
-              </ul>
-              <p class="plan-price"><span>R$</span> <strong>139<sup>,90</sup></strong> <small>/ mês</small></p>
-              <a class="button button-outline plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Residencial%20de%20850%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener"
-                aria-label="Contratar plano residencial de 850 Mega pelo WhatsApp">Quero contratar</a>
-            </article>
+        <div class="plans-intro">
+          <div>
+            <p class="eyebrow">Planos Uaullnet</p>
+            <h2 id="planos-title">Escolha seu plano de internet</h2>
           </div>
-        </section>
-        <section class="plan-panel" id="empresarial" aria-labelledby="empresarial-title">
-          <h2 class="plan-category-title" id="empresarial-title">Planos <em>Comerciais 100% Fibra Óptica</em></h2>
-          <div class="plan-grid">
-            <article class="plan-card">
-              <h3>200<span>Mega</span></h3>
-              <p class="plan-label">100% fibra óptica</p>
-              <ul class="plan-features">
-                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
-              </ul>
-              <p class="plan-price"><span>R$</span> <strong>99<sup>,90</sup></strong> <small>/ mês</small></p>
-              <a class="button button-outline plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Comercial%20de%20200%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener"
-                aria-label="Contratar plano comercial de 200 Mega pelo WhatsApp">Quero contratar</a>
-            </article>
-            <article class="plan-card">
-              <h3>400<span>Mega</span></h3>
-              <p class="plan-label">100% fibra óptica</p>
-              <ul class="plan-features">
-                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> IP fixo</li>
-              </ul>
-              <p class="plan-price"><span>R$</span> <strong>119<sup>,90</sup></strong> <small>/ mês</small></p>
-              <a class="button button-outline plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Comercial%20de%20400%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener"
-                aria-label="Contratar plano comercial de 400 Mega pelo WhatsApp">Quero contratar</a>
-            </article>
-            <article class="plan-card">
-              <h3>700<span>Mega</span></h3>
-              <p class="plan-label">100% fibra óptica</p>
-              <ul class="plan-features">
-                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> IP fixo</li>
-              </ul>
-              <p class="plan-price"><span>R$</span> <strong>139<sup>,90</sup></strong> <small>/ mês</small></p>
-              <a class="button button-outline plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Comercial%20de%20700%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener"
-                aria-label="Contratar plano comercial de 700 Mega pelo WhatsApp">Quero contratar</a>
-            </article>
-            <article class="plan-card">
-              <h3>1000<span>Mega</span></h3>
-              <p class="plan-label">100% fibra óptica</p>
-              <ul class="plan-features">
-                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
-                <li><i class="icon check" aria-hidden="true"></i> IP fixo</li>
-              </ul>
-              <p class="plan-price"><span>R$</span> <strong>189<sup>,90</sup></strong> <small>/ mês</small></p>
-              <a class="button button-outline plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Comercial%20de%201000%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener"
-                aria-label="Contratar plano comercial de 1000 Mega pelo WhatsApp">Quero contratar</a>
-            </article>
+          <div class="plan-filters" role="group" aria-label="Filtrar planos" data-plan-filters hidden>
+            <button type="button" data-plan-filter="all" aria-controls="grade-planos" aria-pressed="true">Todos</button>
+            <button type="button" data-plan-filter="residencial" aria-controls="grade-planos" aria-pressed="false">Residenciais</button>
+            <button type="button" data-plan-filter="comercial" aria-controls="grade-planos" aria-pressed="false">Comerciais</button>
+            <button type="button" data-plan-filter="rural" aria-controls="grade-planos" aria-pressed="false">Rural</button>
           </div>
-        </section>
-        <section class="plan-panel" id="rural" aria-labelledby="rural-title">
-          <div class="rural-card">
-            <div class="rural-copy">
-              <h2 id="rural-title">Planos rurais <em>Fibra óptica ou via rádio</em></h2>
-              <p>Internet para o campo, com opções de fibra óptica ou rádio conforme a cobertura do endereço.</p>
-              <a class="button button-primary" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20internet%20rural%20da%20Uaullnet." target="_blank" rel="noopener">Consultar disponibilidade <i class="icon arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+        <p class="sr-only" data-plan-status role="status"></p>
+        <div class="plan-grid" id="grade-planos">
+          <article class="plan-card" data-plan-category="residencial">
+            <div class="plan-top">
+              <div>
+                <p class="plan-label">Residencial <span>·</span> 100% fibra óptica</p>
+                <h3>250 <span>Mega</span></h3>
+              </div>
+              <span class="plan-icon"><i class="icon house" aria-hidden="true"></i></span>
             </div>
-            <img src="assets/internet-rural.webp" alt="Pessoa usando um notebook na varanda de uma casa no campo" loading="lazy" width="1000" height="667">
-          </div>
-        </section>
-        <p class="plan-note"><i class="icon pin" aria-hidden="true"></i> Planos sujeitos à disponibilidade no endereço. <a href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20da%20Uaullnet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener">Consultar cobertura</a></p>
+            <div class="plan-body">
+              <p class="plan-price"><strong>R$ 89,90</strong> <small>/ mês</small></p>
+              <ul class="plan-features">
+                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
+              </ul>
+            </div>
+            <a class="plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Residencial%20de%20250%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener" aria-label="Contratar plano residencial de 250 Mega pelo WhatsApp">
+              Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="plan-card plan-card-tv" data-plan-category="residencial">
+            <div class="plan-top">
+              <div>
+                <p class="plan-label">Residencial <span>·</span> 100% fibra óptica</p>
+                <h3>550 <span>Mega</span></h3>
+              </div>
+              <span class="plan-icon"><i class="icon tv" aria-hidden="true"></i></span>
+            </div>
+            <div class="plan-body">
+              <p class="plan-price"><strong>R$ 99,90</strong> <small>/ mês</small></p>
+              <ul class="plan-features">
+                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> TV com mais de 150 canais</li>
+              </ul>
+            </div>
+            <a class="plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Residencial%20de%20550%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener" aria-label="Contratar plano residencial de 550 Mega pelo WhatsApp">
+              Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="plan-card plan-card-tv" data-plan-category="residencial">
+            <div class="plan-top">
+              <div>
+                <p class="plan-label">Residencial <span>·</span> 100% fibra óptica</p>
+                <h3>700 <span>Mega</span></h3>
+              </div>
+              <span class="plan-icon"><i class="icon tv" aria-hidden="true"></i></span>
+            </div>
+            <div class="plan-body">
+              <p class="plan-price"><strong>R$ 119,90</strong> <small>/ mês</small></p>
+              <ul class="plan-features">
+                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> TV com mais de 150 canais</li>
+              </ul>
+            </div>
+            <a class="plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Residencial%20de%20700%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener" aria-label="Contratar plano residencial de 700 Mega pelo WhatsApp">
+              Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="plan-card plan-card-tv" data-plan-category="residencial">
+            <div class="plan-top">
+              <div>
+                <p class="plan-label">Residencial <span>·</span> 100% fibra óptica</p>
+                <h3>850 <span>Mega</span></h3>
+              </div>
+              <span class="plan-icon"><i class="icon tv" aria-hidden="true"></i></span>
+            </div>
+            <div class="plan-body">
+              <p class="plan-price"><strong>R$ 139,90</strong> <small>/ mês</small></p>
+              <ul class="plan-features">
+                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> TV com mais de 150 canais</li>
+              </ul>
+            </div>
+            <a class="plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Residencial%20de%20850%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener" aria-label="Contratar plano residencial de 850 Mega pelo WhatsApp">
+              Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="plan-card" data-plan-category="comercial">
+            <div class="plan-top">
+              <div>
+                <p class="plan-label">Comercial <span>·</span> 100% fibra óptica</p>
+                <h3>200 <span>Mega</span></h3>
+              </div>
+              <span class="plan-icon"><i class="icon building" aria-hidden="true"></i></span>
+            </div>
+            <div class="plan-body">
+              <p class="plan-price"><strong>R$ 99,90</strong> <small>/ mês</small></p>
+              <ul class="plan-features">
+                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
+              </ul>
+            </div>
+            <a class="plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Comercial%20de%20200%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener" aria-label="Contratar plano comercial de 200 Mega pelo WhatsApp">
+              Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="plan-card" data-plan-category="comercial">
+            <div class="plan-top">
+              <div>
+                <p class="plan-label">Comercial <span>·</span> 100% fibra óptica</p>
+                <h3>400 <span>Mega</span></h3>
+              </div>
+              <span class="plan-icon"><i class="icon building" aria-hidden="true"></i></span>
+            </div>
+            <div class="plan-body">
+              <p class="plan-price"><strong>R$ 119,90</strong> <small>/ mês</small></p>
+              <ul class="plan-features">
+                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> IP fixo</li>
+              </ul>
+            </div>
+            <a class="plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Comercial%20de%20400%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener" aria-label="Contratar plano comercial de 400 Mega pelo WhatsApp">
+              Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="plan-card" data-plan-category="comercial">
+            <div class="plan-top">
+              <div>
+                <p class="plan-label">Comercial <span>·</span> 100% fibra óptica</p>
+                <h3>700 <span>Mega</span></h3>
+              </div>
+              <span class="plan-icon"><i class="icon building" aria-hidden="true"></i></span>
+            </div>
+            <div class="plan-body">
+              <p class="plan-price"><strong>R$ 139,90</strong> <small>/ mês</small></p>
+              <ul class="plan-features">
+                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> IP fixo</li>
+              </ul>
+            </div>
+            <a class="plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Comercial%20de%20700%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener" aria-label="Contratar plano comercial de 700 Mega pelo WhatsApp">
+              Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="plan-card" data-plan-category="comercial">
+            <div class="plan-top">
+              <div>
+                <p class="plan-label">Comercial <span>·</span> 100% fibra óptica</p>
+                <h3>1000 <span>Mega</span></h3>
+              </div>
+              <span class="plan-icon"><i class="icon building" aria-hidden="true"></i></span>
+            </div>
+            <div class="plan-body">
+              <p class="plan-price"><strong>R$ 189,90</strong> <small>/ mês</small></p>
+              <ul class="plan-features">
+                <li><i class="icon check" aria-hidden="true"></i> Instalação grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> Wi-Fi 5G grátis</li>
+                <li><i class="icon check" aria-hidden="true"></i> IP fixo</li>
+              </ul>
+            </div>
+            <a class="plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20o%20plano%20Comercial%20de%201000%20Mega%20da%20Uaullnet.%20Podem%20me%20ajudar%3F" target="_blank" rel="noopener" aria-label="Contratar plano comercial de 1000 Mega pelo WhatsApp">
+              Quero contratar <i class="icon arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </article>
+          <article class="plan-card plan-card-rural" data-plan-category="rural" id="rural">
+            <div class="plan-top">
+              <div>
+                <p class="plan-label">Rural</p>
+                <h3>Fibra ou rádio</h3>
+              </div>
+              <span class="plan-icon"><i class="icon broadcast" aria-hidden="true"></i></span>
+            </div>
+            <div class="plan-body">
+              <p class="plan-rural-description">Internet para sua propriedade, conforme a cobertura do endereço.</p>
+              <img class="plan-rural-image" src="assets/internet-rural.webp" alt="" width="1000" height="667" loading="lazy">
+            </div>
+            <a class="plan-action" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20de%20internet%20rural%20da%20Uaullnet." target="_blank" rel="noopener">
+              Consultar disponibilidade <i class="icon arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </article>
+        </div>
+        <p class="plan-note"><i class="icon pin" aria-hidden="true"></i> Disponibilidade conforme o endereço. <a href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20da%20Uaullnet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener">Consulte a cobertura</a></p>
       </div>
     </section>
 
-    <div class="service-strip">
-      <ul class="wrap service-list">
-        <li><i class="icon lightning" aria-hidden="true"></i> Fibra de até 1000 Mega</li>
-        <li><i class="icon wifi" aria-hidden="true"></i> Wi-Fi 5G nos planos fibra</li>
-        <li><i class="icon headset" aria-hidden="true"></i> Suporte de domingo a domingo</li>
-      </ul>
-    </div>
+    <section class="lower-section customer-section" id="suporte" aria-labelledby="customer-title">
+      <div class="wrap">
+        <div class="customer-banner lower-split">
+          <figure class="customer-photo">
+            <img src="assets/atendimento.webp" alt="Atendente e cliente conversando em um espaço de atendimento" width="1200" height="900" loading="lazy" decoding="async">
+            <figcaption>Imagem ilustrativa</figcaption>
+          </figure>
+          <div class="customer-copy">
+            <p class="lower-label">Atendimento ao cliente</p>
+            <h2 class="lower-heading" id="customer-title">Já é cliente Uaullnet?</h2>
+            <p>Dúvidas com a conexão ou com seu plano? Nossa equipe está disponível de domingo a domingo.</p>
+            <div class="lower-actions">
+              <a class="button customer-primary" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Preciso%20de%20suporte%20para%20minha%20conex%C3%A3o%20Uaullnet." target="_blank" rel="noopener"><i class="icon whatsapp" aria-hidden="true"></i> Falar com o suporte</a>
+              <a class="button customer-secondary" href="#duvidas">Perguntas frequentes</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <section class="benefits section section-light" id="beneficios" aria-labelledby="beneficios-title">
+    <section class="lower-section television-section" id="tv" aria-labelledby="tv-title">
+      <div class="wrap lower-split television-layout">
+        <div class="television-copy">
+          <p class="lower-label">Internet + TV</p>
+          <h2 class="lower-heading" id="tv-title">Fibra para conectar.<br>TV para aproveitar.</h2>
+          <p>Assista a filmes, séries e esportes com a TV que acompanha os planos de fibra residencial de 550, 700 e 850 Mega.</p>
+          <a class="button television-button" href="#planos">Comparar planos <i class="icon arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+        <figure class="television-preview">
+          <img src="assets/banner-tv.webp" alt="Casal assistindo à TV em casa" width="1600" height="640" loading="lazy" decoding="async">
+          <figcaption>
+            <span class="television-tag"><i class="icon tv" aria-hidden="true"></i> TV Uaullnet</span>
+            <span class="television-count">+150 canais</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="lower-section benefits" id="beneficios" aria-labelledby="beneficios-title">
       <div class="wrap lower-split benefits-layout">
-        <img class="benefits-image" src="assets/beneficios.webp" alt="" width="1200" height="900" loading="lazy" decoding="async">
         <div class="benefits-copy">
-          <h2 class="lower-heading" id="beneficios-title"><em>Benefícios</em> da<br>fibra óptica.</h2>
+          <p class="lower-label">Benefícios da fibra</p>
+          <h2 class="lower-heading" id="beneficios-title">Uma conexão para cada momento do dia</h2>
           <ul class="benefits-list">
             <li>
-              <i class="icon lightning" aria-hidden="true"></i>
-              <p>Velocidade para <strong>assistir, jogar e baixar arquivos</strong> com planos de até 1000 Mega.</p>
-            </li>
-            <li>
-              <i class="icon laptop" aria-hidden="true"></i>
-              <p>Estabilidade para <strong>estudar, trabalhar e fazer videochamadas</strong> em casa.</p>
+              <i class="icon tv" aria-hidden="true"></i>
+              <div><strong>Entretenimento</strong><span>Filmes, séries e jogos online.</span></div>
             </li>
             <li>
               <i class="icon wifi" aria-hidden="true"></i>
-              <p>Wi-Fi 5G nos planos fibra para conectar <strong>vários aparelhos ao mesmo tempo.</strong></p>
+              <div><strong>Wi-Fi 5G</strong><span>Vários aparelhos conectados.</span></div>
+            </li>
+            <li>
+              <i class="icon laptop" aria-hidden="true"></i>
+              <div><strong>Trabalho e estudo</strong><span>Videochamadas e aulas online.</span></div>
+            </li>
+            <li>
+              <i class="icon lightning" aria-hidden="true"></i>
+              <div><strong>Até 1000 Mega</strong><span>Velocidade para baixar arquivos.</span></div>
             </li>
           </ul>
-          <a class="button button-primary lower-button" href="#planos">Quero meu plano</a>
         </div>
+        <img class="benefits-image" src="assets/beneficios.webp" alt="" width="1200" height="900" loading="lazy" decoding="async">
       </div>
     </section>
 
-    <div class="lower-dark">
-      <section class="support section" id="suporte" aria-labelledby="suporte-title">
-        <div class="wrap lower-split support-layout">
-          <div class="support-copy">
-            <h2 class="lower-heading" id="suporte-title">Suporte de<br><em>domingo a<br>domingo.</em></h2>
-            <p>Precisa de ajuda com sua conexão? Fale com a equipe da Uaullnet.</p>
-            <a class="button button-primary lower-button" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Preciso%20de%20suporte%20para%20minha%20conex%C3%A3o%20Uaullnet." target="_blank" rel="noopener"><i class="icon whatsapp" aria-hidden="true"></i> Falar com o suporte</a>
-          </div>
-          <img class="support-image" src="assets/suporte.webp" alt="" width="1200" height="900" loading="lazy" decoding="async">
+    <section class="lower-section faq-section" id="duvidas" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="lower-section-heading">
+          <p class="lower-label">Central de ajuda</p>
+          <h2 class="lower-heading" id="faq-title">Perguntas frequentes</h2>
         </div>
-      </section>
-
-      <section class="about section" aria-labelledby="sobre-title">
-        <div class="wrap lower-split about-layout">
-          <div class="about-art" aria-hidden="true">
-            <div class="about-tv">
-              <i class="icon wifi"></i>
-              <span>+150 canais</span>
-            </div>
-          </div>
-          <div class="about-copy">
-            <h2 class="lower-heading" id="sobre-title">Sobre nós<em>.</em></h2>
-            <p>A Uaullnet conecta casas, empresas e propriedades rurais no centro do Paraná com opções de fibra óptica e internet via rádio.</p>
-            <p>Os planos residenciais de <strong>550, 700 e 850 Mega</strong> incluem TV com mais de 150 canais.</p>
-            <a class="button button-primary lower-button" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20um%20plano%20da%20Uaullnet." target="_blank" rel="noopener"><i class="icon whatsapp" aria-hidden="true"></i> Falar com especialista</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="wrap lower-faq" aria-labelledby="faq-title">
-        <h2 id="faq-title">Perguntas frequentes</h2>
-        <div class="faq">
+        <div class="faq-list">
           <details>
-            <summary>Como saber se meu endereço é atendido?<i class="icon plus" aria-hidden="true"></i></summary>
-            <p>Informe o endereço à equipe da Uaullnet pelo WhatsApp para consultar a cobertura.</p>
+            <summary>A Uaullnet atende meu endereço?<i class="icon plus" aria-hidden="true"></i></summary>
+            <p><a href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20da%20Uaullnet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener">Informe seu endereço pelo WhatsApp</a> para a equipe consultar a cobertura.</p>
           </details>
           <details>
-            <summary>Quais planos têm TV?<i class="icon plus" aria-hidden="true"></i></summary>
+            <summary>Quais planos incluem TV?<i class="icon plus" aria-hidden="true"></i></summary>
             <p>Os planos residenciais de 550, 700 e 850 Mega incluem TV com mais de 150 canais. Confirme a programação com a equipe.</p>
           </details>
           <details>
             <summary>Quais planos comerciais têm IP fixo?<i class="icon plus" aria-hidden="true"></i></summary>
             <p>O IP fixo está incluído nos planos comerciais de 400, 700 e 1000 Mega.</p>
           </details>
+          <details>
+            <summary>Como funciona a internet rural?<i class="icon plus" aria-hidden="true"></i></summary>
+            <p>A Uaullnet oferece internet rural por fibra óptica ou rádio. A tecnologia disponível depende da cobertura no seu endereço.</p>
+          </details>
+          <details>
+            <summary>Como faço para contratar pelo WhatsApp?<i class="icon plus" aria-hidden="true"></i></summary>
+            <p>Escolha <a href="#planos">um plano</a> e clique no botão de contratação para abrir o WhatsApp com a opção que você selecionou.</p>
+          </details>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
 
-    <section class="contact section section-light" id="contato" aria-labelledby="contato-title">
-      <div class="wrap lower-split contact-layout">
-        <div class="contact-copy">
-          <h2 class="lower-heading" id="contato-title">Conexão veloz e<br> atendimento no <em>centro do Paraná.</em></h2>
-          <p>Fale pelo WhatsApp ou visite um dos nossos escritórios regionais.</p>
-          <ul class="contact-cities" aria-label="Escritórios regionais">
-            <li><i class="icon pin" aria-hidden="true"></i> Manoel Ribas</li>
-            <li><i class="icon pin" aria-hidden="true"></i> Nova Tebas</li>
-            <li><i class="icon pin" aria-hidden="true"></i> Ivaiporã</li>
-          </ul>
-          <a class="button button-primary lower-button" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20um%20plano%20da%20Uaullnet." target="_blank" rel="noopener"><i class="icon whatsapp" aria-hidden="true"></i> (43) 99984-9498</a>
+    <section class="lower-section contact" id="contato" aria-labelledby="contato-title">
+      <div class="wrap">
+        <div class="contact-heading">
+          <div>
+            <p class="lower-label">Centro do Paraná</p>
+            <h2 class="lower-heading" id="contato-title">Onde estamos</h2>
+            <p>Consulte a cobertura no seu endereço ou fale com nossa equipe sobre os escritórios regionais.</p>
+          </div>
+          <a class="button button-primary" href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20a%20disponibilidade%20da%20Uaullnet%20no%20meu%20endere%C3%A7o." target="_blank" rel="noopener"><i class="icon whatsapp" aria-hidden="true"></i> Consultar cobertura</a>
         </div>
-        <figure class="contact-image">
-          <img src="assets/atendimento.webp" alt="Pessoas conversam em um espaço de atendimento" width="1200" height="900" loading="lazy" decoding="async">
-          <figcaption>Imagem ilustrativa</figcaption>
-        </figure>
+        <ul class="contact-cities" aria-label="Escritórios regionais">
+          <li><i class="icon pin" aria-hidden="true"></i> Manoel Ribas</li>
+          <li><i class="icon pin" aria-hidden="true"></i> Nova Tebas</li>
+          <li><i class="icon pin" aria-hidden="true"></i> Ivaiporã</li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer lower-footer">
-    <div class="wrap footer-inner">
-      <div class="footer-identity">
+  <footer class="lower-footer">
+    <div class="wrap lower-footer-grid">
+      <div class="lower-footer-brand">
         <a class="brand" href="#inicio" aria-label="Uaullnet, início">
-          <span class="brand-mark"><i class="icon wifi" aria-hidden="true"></i></span>
-          <span>uaullnet<span class="brand-period">.</span></span>
+          <img src="assets/logo-uaull.png" alt="Uaullnet" width="1500" height="583" loading="lazy" decoding="async">
         </a>
-        <small>© Uaullnet. Todos os direitos reservados.</small>
+        <p>Internet para casas, empresas e propriedades rurais no centro do Paraná.</p>
       </div>
       <nav aria-label="Rodapé">
-        <a href="#planos">Planos</a>
-        <a href="#suporte">Suporte</a>
-        <a href="#contato">Contato</a>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#planos">Planos</a></li>
+          <li><a href="#tv">Internet + TV</a></li>
+          <li><a href="#contato">Onde estamos</a></li>
+        </ul>
       </nav>
+      <nav aria-label="Ajuda">
+        <h2>Precisa de ajuda?</h2>
+        <ul>
+          <li><a href="#suporte">Suporte</a></li>
+          <li><a href="#duvidas">Perguntas frequentes</a></li>
+        </ul>
+      </nav>
+      <div class="lower-footer-contact">
+        <h2>Fale com a Uaullnet</h2>
+        <a href="https://api.whatsapp.com/send?phone=5543999849498&amp;text=Ol%C3%A1%21%20Quero%20contratar%20um%20plano%20da%20Uaullnet." target="_blank" rel="noopener"><i class="icon whatsapp" aria-hidden="true"></i> (43) 99984-9498</a>
+        <p>Atendimento de domingo a domingo.</p>
+      </div>
+    </div>
+    <div class="wrap lower-footer-bottom">
+      <small>© Uaullnet. Todos os direitos reservados.</small>
     </div>
   </footer>
 </body>
