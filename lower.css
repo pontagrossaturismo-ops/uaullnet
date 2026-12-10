@@ -493,6 +493,12 @@
   color: #fff;
 }
 
+@media (max-width: 780px) {
+  .developer-credit {
+    padding-bottom: calc(86px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 @media (max-width: 850px) {
   .lower-split {
     gap: 1.45rem;
